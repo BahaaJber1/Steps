@@ -2,6 +2,9 @@
 
 A simple React app that demonstrates a multi-step process UI with navigation and custom messages. Built as part of a React learning project.
 
+<img width="1914" height="905" alt="image" src="https://github.com/user-attachments/assets/2372cc00-d804-4e55-bd1a-c2a09519e870" />
+
+
 ## Features
 
 - Three-step process with progress indicators.
